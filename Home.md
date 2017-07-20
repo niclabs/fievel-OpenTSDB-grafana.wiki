@@ -101,6 +101,8 @@ a subsample period to aggregate the datapoints (possibly you will want start-end
 5. topQueryTimeout in the case that the query fails (in seconds).
 6. topListsRefreshingTime that specifies the interval of time between each query to update the Top lists.
 
+Run parser.py to start receiving metrics from Fievel and start sending them to Prometheus and OpenTSDB. Run parserOpenTSDB.py if you plan to use OpenTSDB only. And parserPrometheus.py for just using Prometheus as destination.
+
 **Other things to consider**
 
 - Delete
