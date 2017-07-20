@@ -116,7 +116,7 @@ alter ‘tsdb-meta′, NAME => ‘t′, TTL => time-in-seconds
 
 - Grafana gexp support
 
-As mentioned in **how it works section**, the application is performing a query that Grafana doesn't actually support, but it would be great if it does, as indicated in this [issue](https://github.com/grafana/grafana/issues/3805).
+As mentioned in **how it works** section, the application is performing a query that Grafana doesn't actually support, but it would be great if it does, as indicated in this [issue](https://github.com/grafana/grafana/issues/3805).
 
 - OpenTSDB query bug
 
