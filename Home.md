@@ -113,3 +113,11 @@ Next, you should set a TTL to both datapoints and metadata by running the follow
 alter ‘tsdb′, NAME => ‘t′, TTL => time-in-seconds
 
 alter ‘tsdb-meta′, NAME => ‘t′, TTL => time-in-seconds
+
+- Grafana gexp support
+
+As mentioned in **how it works section**, the application is performing a query that Grafana doesn't actually support, but it would be great if it does, as indicated in this [issue](https://github.com/grafana/grafana/issues/3805).
+
+- OpenTSDB query bug
+
+Another issue is that the Top lists do not always return the expected values, due to some 'empty' values that the query returns. Apparently, this regards to the following github issues in OpenTSDB: [issue1](https://github.com/OpenTSDB/opentsdb/issues/672), [issue2](https://github.com/OpenTSDB/opentsdb/issues/540). So we should wait for this to be solved in future releases of OpenTSDB.
