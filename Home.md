@@ -110,9 +110,9 @@ In case you want data to be automatically deleted, you have to alter the hbase t
 
 Next, you should set a TTL to both datapoints and metadata by running the following commands:
 
-alter ‘tsdb′, NAME => ‘t′, TTL => time-in-seconds
+alter 'tsdb′, NAME => 't′, TTL => time-in-seconds
 
-alter ‘tsdb-meta′, NAME => ‘t′, TTL => time-in-seconds
+alter 'tsdb-meta′, NAME => 'name′, TTL => time-in-seconds
 
 - Grafana gexp support
 
