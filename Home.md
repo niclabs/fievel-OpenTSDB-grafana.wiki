@@ -37,7 +37,7 @@ Fievel's output is published in some Redis pubsub channels where fievel-OpenTSDB
 
 Grafana has OpenTSDB as a default datasource, so it is pretty simple to query, filter, aggregate and visualize its data in multiple graphs and dashboards. However, one of the dashboards designed in this repository wasn't able to obtain the graph simply by Grafana features. In particular, it pretends to maintain an updatable list of the Top domains and clients interacting with the monitored DNS servers; that is, the ones that have made more queries in a specified period of time. Even though the OpenTSDB's query language does support this functionality, it uses a especial type of query that Grafana does not implement: 'gexp.' That is why this job was left also to the application, that executes the query periodically by HTTP protocol to update the list.
 
-Finally, Prometheus can't handle the amount of timeseries that are meant to be stored in the TopK dashbaord. But it can handle the metrics sent to the Answers&Queries Dashboard in Grafana. OpenTSDB also does and it is more reliable, so it is not really necessary to use Prometheus, but the option is still supported. Fieveleus just sends the metrics through Prometheus' Pushgateway in this case.
+Finally, Prometheus can't handle the amount of timeseries that are meant to be stored in the TopK dashbaord. But it can handle the metrics sent to the Answers&Queries Dashboard in Grafana. OpenTSDB also does and it is more reliable, so it is not really necessary to use Prometheus, but the option is still supported. Fievel-OpenTSDB-grafana just sends the metrics through Prometheus' Pushgateway in this case.
 
 
 
