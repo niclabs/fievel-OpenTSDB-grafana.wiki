@@ -100,3 +100,16 @@ Use the 'config.json' file to configure the application:
 a subsample period to aggregate the datapoints (possibly you will want start-end); and a k value that specifies the length of the lists.
 5. topQueryTimeout in the case that the query fails (in seconds).
 6. topListsRefreshingTime that specifies the interval of time between each query to update the Top lists.
+
+**Other things to consider**
+
+- Delete
+
+If you want to delete data, OpenTSDB provides both shell scripts and a http api for this purpose, just refer to its [documentation](http://opentsdb.net/docs/build/html/index.html).
+In case you want data to be automatically deleted, you have to alter the hbase tables. You can do this by running its shell: ./bin/hbase shell
+
+Next, you should set a TTL to both datapoints and metadata by running the following commands:
+
+alter ‘tsdb′, NAME => ‘t′, TTL => time-in-seconds
+
+alter ‘tsdb-meta′, NAME => ‘t′, TTL => time-in-seconds
