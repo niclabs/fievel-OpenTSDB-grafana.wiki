@@ -121,3 +121,10 @@ As mentioned in **how it works section**, the application is performing a query 
 - OpenTSDB query bug
 
 Another issue is that the Top lists do not always return the expected values, due to some 'empty' values that the query returns. Apparently, this regards to the following github issues in OpenTSDB: [issue1](https://github.com/OpenTSDB/opentsdb/issues/672), [issue2](https://github.com/OpenTSDB/opentsdb/issues/540). So we should wait for this to be solved in future releases of OpenTSDB.
+
+**Future Work**
+
+- Try other specialized databases as OpenTSDB showed a good result but it is still in development.
+- The QueriesSummaryListener actually does a lot of work, it would be a nice idea to relieve it by implementing threads or finding another way to make it simpler.
+- Wait for the issues mentioned before to improve and make the system faster and more reliable
+- Make the installation and running process simpler by using Docker
